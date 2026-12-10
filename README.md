@@ -4,7 +4,7 @@ A personality quiz that matches you with one of five **Wind Breaker** first-year
 
 By answering 33 everyday scenario questions, none of which mention the characters, finds out whose personality is closest to yours.
 
-> **Unofficial fan-made project.** Created for learning and entertainment purposes only. Wind Breaker and its characters belong to their respective creators and publishers.
+> **Unofficial fan-made project.** Created for learning and entertainment purposes only. Wind Breaker and its characters belong to their respective creators and publishers
 
 ---
 
