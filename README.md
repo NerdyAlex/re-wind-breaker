@@ -101,7 +101,7 @@ The app expects these files in `public/`:
 | --- | --- |
 | `bg/furin.jpg` | Background image |
 | `chars/<id>.png` | Transparent character cutouts |
-| `collage/<id>.png` | Collage image for the result panel |
+
 
 `<id>` is one of `nirei`, `suo`, `sugishita`, `kiryu`, `tsugeura`.
 
