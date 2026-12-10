@@ -31,7 +31,8 @@ export default function RootLayout({
     <html lang="en">
       <body className="min-h-dvh">
         <Backdrop />
-        <main className="relative z-10 min-h-dvh">{children}</main>
+        <main className="relative z-10 flex min-h-dvh flex-col justify-between">{children}</main>
+
       </body>
     </html>
   );

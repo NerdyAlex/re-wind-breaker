@@ -42,8 +42,8 @@ export default function Assessment({ onFinish }: Props) {
     else setCurrent((c) => c + 1);
   }
 
-      return (
-    <section className="mx-auto flex h-dvh max-w-2xl flex-col justify-center px-4 py-4">
+   return (
+    <section className="mx-auto flex w-full max-w-2xl flex-1 flex-col justify-center px-4 py-4">
       <QuestionCard
         index={current}
         total={questions.length}

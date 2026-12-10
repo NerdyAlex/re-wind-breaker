@@ -7,7 +7,7 @@ export default function Result({ character, onRestart }: Props) {
   const info = descriptions[character.id];
 
   return (
-    <section className="mx-auto max-w-4xl px-4 py-8 text-center sm:py-14">
+    <section className="mx-auto w-full max-w-4xl px-4 py-8 text-center sm:py-14">
       <p className="mb-2 text-[11px] font-bold uppercase tracking-[0.3em] text-[#ffd23f]">
         Your Reincarnation Has Been Determined
       </p>

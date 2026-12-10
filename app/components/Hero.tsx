@@ -2,8 +2,8 @@ import { Sprites } from "./Sprites";
 
 export default function Hero({ onStart }: { onStart: () => void }) {
   return (
-    <section className="flex h-dvh flex-col items-center justify-between px-5 pt-[10vh] text-center">
-      <div className="max-w-md">
+    <section className="flex flex-1 flex-col items-center px-5 text-center mt-12">
+      <div className="my-auto max-w-md py-6">
         <p className="text-[11px] font-bold uppercase tracking-[0.3em] text-[#ffd23f]">
           Personality Test
         </p>

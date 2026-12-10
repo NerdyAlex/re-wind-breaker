@@ -33,7 +33,7 @@ export default function Home() {
         {stage === "intro" && (
           <>
             <Hero onStart={() => setStage("assessment")} />
-            <CharacterGrid />
+            {/* <CharacterGrid /> */}
           </>
         )}
         {stage === "assessment" && <Assessment onFinish={handleFinish} />}

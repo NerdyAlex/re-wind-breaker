@@ -1,6 +1,6 @@
 export default function Footer() {
   return (
-    <footer className="border-t border-white/10 py-8 px-6 text-center">
+    <footer className="border-t border-white/10 py-4 px-6 text-center">
       <p className="text-gray-600 text-xs">
         RE: WIND BREAKER — An unofficial fan-made project.
       </p>

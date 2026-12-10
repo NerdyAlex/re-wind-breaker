@@ -28,7 +28,7 @@ export function QuestionCard({
   const percent = Math.round((index / total) * 100);
 
   return (
-    <div className="flex max-h-full min-h-0 flex-col rounded-2xl border border-[#2fbf71]/60 bg-black/75 p-4 sm:p-6">
+    <div className="mt-10 flex flex-col rounded-2xl border border-[#2fbf71]/60 bg-black/75 p-4 sm:p-6">
       <div className="mb-3 flex shrink-0 items-center justify-between text-[11px] font-bold tracking-widest text-[#ffd23f]">
         <span>
           QUESTION {String(index + 1).padStart(2, "0")} /{" "}
@@ -45,12 +45,12 @@ export function QuestionCard({
         {question}
       </h3>
 
-      <div className="mt-4 flex min-h-0 flex-1 flex-col gap-2 overflow-y-auto">
+      <div className="mt-4 flex-1 flex-col gap-2">
         {options.map((opt) => (
           <button
             key={opt.id}
             onClick={() => onChoose(opt.id)}
-            className={`w-full shrink-0 rounded-lg border px-3 py-2.5 text-left text-sm ${
+            className={`w-full shrink-0 mb-2 rounded-lg border px-3 py-3 text-left text-sm ${
               selected === opt.id
                 ? "border-[#ffd23f] bg-[#ffd23f]/15 text-white"
                 : "border-white/15 bg-white/5 text-white/90 active:border-[#2fbf71]"
@@ -72,7 +72,7 @@ export function QuestionCard({
         <button
           onClick={onNext}
           disabled={selected === null}
-          className="rounded-full bg-[#2fbf71] px-7 py-2 text-sm font-black text-black disabled:opacity-30"
+          className="rounded-full bg-[#2fbf71] px-7 py-2 text-sm font-black text-black disabled:bg-white/10 disabled:text-white/40"
         >
           {isLast ? "See Result" : "Next"}
         </button>
