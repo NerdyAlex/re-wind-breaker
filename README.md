@@ -10,13 +10,14 @@ By answering 33 everyday scenario questions, none of which mention the character
 
 ## Screenshots
 
+
 | Home | Question | Result |
 | :---: | :---: | :---: |
-| ![Home screen](docs/screenshots/home.png) | ![Question screen](docs/screenshots/question.png) | ![Result screen](docs/screenshots/result.png) |
+| ![Home screen](docs/screenshots/home.PNG) | ![Question screen](docs/screenshots/question.PNG) | ![Result screen](docs/screenshots/result.PNG) |
 
 **Desktop view**
 
-![Desktop result screen](docs/screenshots/desktop-result.png)
+![Desktop result screen](docs/screenshots/desktop-result.PNG)
 
 
 ---
