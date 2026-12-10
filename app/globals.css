@@ -1,0 +1,37 @@
+@import "tailwindcss";
+
+:root {
+  --paper: #ffffff;
+  --leaf: #2fbf71;
+  --leaf-deep: #17803f;
+  --sun: #ffd23f;
+  --ink: #1b2a21;
+}
+@keyframes rise { from { opacity: 0; transform: translateY(16px); } to { opacity: 1; transform: none; } }
+@keyframes bob  { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-6px); } }
+
+@theme {
+  --color-dark: #101010;
+  --color-panel: #191919;
+  --color-accent: #e63946;
+  --color-muted: #a1a1aa;
+}
+
+/* @media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
+  }
+} */
+
+/* body {
+  @apply bg-dark text-white min-h-screen;
+} */
+
+
+html,
+body {
+  height: 100%;
+  background: #050805;
+  color: #ffffff;
+}
