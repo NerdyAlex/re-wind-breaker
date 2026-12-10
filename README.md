@@ -10,8 +10,6 @@ By answering 33 everyday scenario questions, none of which mention the character
 
 ## Screenshots
 
-<!-- Replace the paths below with your own images, e.g. put them in docs/screenshots/ -->
-
 | Home | Question | Result |
 | :---: | :---: | :---: |
 | ![Home screen](docs/screenshots/home.png) | ![Question screen](docs/screenshots/question.png) | ![Result screen](docs/screenshots/result.png) |
@@ -29,7 +27,7 @@ By answering 33 everyday scenario questions, none of which mention the character
 - **Simple, transparent scoring:** each answer is worth a point for one character, and the highest total wins
 - **Result screen** with a character title, personality description, trait tags, a strength, and a "watch out for" note
 - **Mobile-first and responsive:** designed for phones first, with a two-column layout on larger screens
-- **Back and forward navigation** between questions, with a progress bar
+
 
 ## Tech Stack
 

@@ -15,7 +15,7 @@ export default function Hero({ onStart }: { onStart: () => void }) {
         </p>
         <button
           onClick={onStart}
-          className="mt-7 rounded-full bg-[#2fbf71] px-10 py-3 text-sm font-black uppercase tracking-widest text-black active:bg-[#ffd23f]"
+          className="mt-7 rounded-full text-black bg-[#2fbf71] px-10 py-3 text-sm font-black uppercase tracking-widest active:bg-[#ffd23f]"
         >
           Begin
         </button>

@@ -6,7 +6,7 @@ export default function Header() {
           RE:<span className="text-[#2fbf71]">WB</span>
         </a>
 
-        <span className="text-[11px] uppercase tracking-widest text-[#2fbf71]">
+        <span className="text-[11px] uppercase tracking-widest  text-[#ffd23f]">
           WBK Project
         </span>
       </nav>
